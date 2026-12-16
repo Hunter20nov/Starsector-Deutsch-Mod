@@ -1,0 +1,41 @@
+name: "Technik und Mods"
+description: "Melde Installationsprobleme, Abstürze oder Konflikte mit Mods."
+body:
+  - type: "markdown"
+    attributes:
+      value: "**Bitte schütze deine Daten.** Screenshots sind freiwillig. Entferne Namen, Kontaktdaten und private Pfade. Keine Spielstände, vollständigen Logs oder Spieldateien anhängen."
+  - type: "dropdown"
+    id: "art"
+    attributes:
+      label: "Thema"
+      options:
+        - "Technischer Fehler"
+        - "Mod-Kompatibilität"
+    validations:
+      required: true
+  - type: "input"
+    id: "versionen"
+    attributes:
+      label: "Versionen von Starsector, Starsector Deutsch und PatchLib"
+      description: "Bitte gib alle drei Versionsnummern an. Falls eine fehlt, vermerke das kurz."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "umgebung"
+    attributes:
+      label: "Betriebssystem und aktive Mods"
+      description: "Nenne die Modversionen und, soweit bekannt, die Ladereihenfolge."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "bericht"
+    attributes:
+      label: "Was passiert und was hattest du erwartet?"
+      description: "Beschreibe die Schritte, den Zeitpunkt und die Häufigkeit. Falls schon bekannt, welche Kombination von Mods löst den Fehler aus?"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "zusatz"
+    attributes:
+      label: "Bereinigter Fehlerauszug oder Screenshot (optional)"
+      description: "Wenige Zeilen rund um die Fehlermeldung reichen aus. Bitte prüfe auch den Bildausschnitt auf private Angaben."

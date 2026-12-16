@@ -1,0 +1,42 @@
+name: "Text und Darstellung"
+description: "Melde eine Textstelle oder schlage eine Verbesserung vor."
+body:
+  - type: "markdown"
+    attributes:
+      value: "**Bitte schütze deine Daten.** Screenshots sind freiwillig. Entferne Namen, Kontaktdaten und private Pfade. Keine Spielstände, vollständigen Logs oder Spieldateien anhängen."
+  - type: "dropdown"
+    id: "art"
+    attributes:
+      label: "Thema"
+      options:
+        - "Übersetzungsfehler"
+        - "Fehlender oder englischer Text"
+        - "Darstellungsfehler"
+        - "Verbesserungsvorschlag"
+    validations:
+      required: true
+  - type: "input"
+    id: "versionen"
+    attributes:
+      label: "Versionen von Starsector, Starsector Deutsch und PatchLib"
+      description: "Bitte gib alle drei Versionsnummern an. Falls eine fehlt, vermerke das kurz."
+    validations:
+      required: true
+  - type: "input"
+    id: "umgebung"
+    attributes:
+      label: "Fundstelle und Weg zur Anzeige"
+      description: "In welcher Ansicht oder Gesprächssituation tritt das Problem auf? Nenne nach Möglichkeit auch beteiligte Mods."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "bericht"
+    attributes:
+      label: "Was fällt dir auf?"
+      description: "Nenne den kurzen Wortlaut und beschreibe den Fehler oder deinen Vorschlag. Bei Darstellungsfehlern ergänze bitte Auflösung und UI-Skalierung."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "zusatz"
+    attributes:
+      label: "Zugeschnittener Screenshot oder weitere Hinweise (optional)"
