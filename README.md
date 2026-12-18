@@ -4,15 +4,13 @@
 
 Ob du gerade deinen ersten Frachter kaufst oder schon eine ganze Kolonie versorgst, ich möchte, dass du Starsector über die Weihnachtsfeiertage auf Deutsch erleben kannst. Dafür habe ich bereits große Teile des Grundspiels übersetzt, darunter Dialoge, Menüs, Handelsanzeigen und Beschreibungen von Schiffen und Ausrüstung.
 
-Starsector Deutsch ist meine kostenlose, inoffizielle Übersetzung des Grundspiels. Mit der Weihnachtsbeta kannst du die bisherige Fassung ausprobieren, während ich die Texte weiter überarbeite.
+Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der Weihnachtsbeta kannst du die bisherige Fassung ausprobieren, während ich die Texte weiter überarbeite.
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
 ## Freiwillige Unterstützung
 
 Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen Kaffee auf Ko-fi.
-
-Die Übersetzung bleibt selbstverständlich kostenlos.
 
 **[☕ Spendiere mir einen Kaffee](https://ko-fi.com/starsectordeutschmod)**
 
@@ -51,4 +49,4 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on a free, unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
+I’m working on an unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.

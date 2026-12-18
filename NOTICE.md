@@ -2,7 +2,7 @@
 
 Starsector ist ein Spiel von Fractal Softworks. Für die Übersetzung benötigst du eine eigene Installation des Grundspiels.
 
-**Starsector Deutsch** ist mein unabhängiges, kostenloses und inoffizielles Übersetzungsprojekt. Ich habe JavaLoc entwickelt, um auch Texte übersetzen zu können, die das Spiel direkt im Programm erzeugt. In der Weihnachtsbeta 1 ist JavaLoc Teil der deutschen Mod.
+**Starsector Deutsch** ist mein unabhängiges und inoffizielles Übersetzungsprojekt. Ich habe JavaLoc entwickelt, um auch Texte übersetzen zu können, die das Spiel direkt im Programm erzeugt. In der Weihnachtsbeta 1 ist JavaLoc Teil der deutschen Mod.
 
 ## PatchLib
 
