@@ -11,6 +11,8 @@ Für die **Weihnachtsbeta 1 (v0.181.0)** brauchst du **Starsector 0.98.5a-RC10**
 
 JavaLoc ist bereits integriert. Du brauchst es weder separat zu installieren noch zu aktivieren.
 
+Weitere Hinweise von Lukas04 findest du im [PatchLib-Beitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0).
+
 Viel Spaß mit Starsector auf Deutsch!
 
 ## Aktualisierung

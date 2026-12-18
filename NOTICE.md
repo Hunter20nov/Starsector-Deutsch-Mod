@@ -6,6 +6,6 @@ Starsector ist ein Spiel von Fractal Softworks. Für die Übersetzung benötigst
 
 ## PatchLib
 
-Danke an Lukas04 für die Entwicklung von PatchLib! Für die Weihnachtsbeta 1 benötigst du [Original-PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). Die Bibliothek beziehst du separat beim Entwickler.
+Danke an **Lukas04** für die Entwicklung von PatchLib! Für die Weihnachtsbeta 1 benötigst du [Original-PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). Die Bibliothek beziehst du separat beim Entwickler. Weitere Informationen findest du im [Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0).
 
 [Installation](docs/Installation.md) · [Startseite](README.md)

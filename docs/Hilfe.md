@@ -10,6 +10,10 @@ Sichere deine Spielstände vor der Installation und vor jedem Update. Lass alle 
 
 Die Weihnachtsbeta 1 ist für **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) vorgesehen. Ist diese PatchLib-Version schon installiert, kannst du sie auch für die Übersetzung verwenden.
 
+## Muss ich etwas an Java ändern?
+
+Bei einer normalen Starsector-Installation musst du nichts ändern. Nur wenn du Starsector nachträglich auf **Java 25 oder höher** umgestellt hast, betrifft dich eine bekannte Inkompatibilität mit PatchLib 1.1.2. Laut [Dokumentation von Lukas04](https://github.com/Lukas22041/PatchLib/blob/1.1.2/README.md) behebt die Mod **Fast Rendering** dieses Problem.
+
 ## Wo ist JavaLoc im Launcher?
 
 Ich habe JavaLoc direkt in **Starsector Deutsch** integriert. Für die Übersetzung aktivierst du **PatchLib** und **Starsector Deutsch**. Siehst du zusätzlich einen eigenen JavaLoc-Eintrag, kann noch eine ältere Kopie installiert sein. Folge dann den [Hinweisen zur Aktualisierung](Installation.md).

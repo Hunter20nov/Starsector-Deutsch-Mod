@@ -8,15 +8,31 @@ Starsector Deutsch ist meine kostenlose, inoffizielle Übersetzung des Grundspie
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
+## Freiwillige Unterstützung
+
+Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen Kaffee auf Ko-fi.
+
+Die Übersetzung bleibt selbstverständlich kostenlos.
+
+**[☕ Spendiere mir einen Kaffee](https://ko-fi.com/starsectordeutschmod)**
+
 ## Die Weihnachtsbeta ausprobieren
 
-Du brauchst **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). **JavaLoc ist vollständig integriert.** Du musst es weder separat installieren noch aktivieren.
+Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat. **JavaLoc ist vollständig integriert.** Du musst es weder separat installieren noch aktivieren.
 
 Nach der Freigabe findest du unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) im Abschnitt **Assets** das Spielerpaket mit diesem Dateinamen.
 
 `Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip`
 
 Die automatisch erzeugten Archive **Source code** und **Code → Download ZIP** enthalten nur die Dateien dieser Projektseite. Sichere vor der Installation und vor jedem Update deine Spielstände. Die [kurze Anleitung](docs/Installation.md) führt dich durch die Installation.
+
+## Danksagung
+
+Ein herzliches Dankeschön an **Alex** und **Fractal Softworks** für dieses großartige Spiel!
+
+Vielen Dank auch an **Lukas04** für die Entwicklung von PatchLib, die einen wichtigen Beitrag zur technischen Umsetzung dieser Übersetzung leistet.
+
+[PatchLib im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0) · [PatchLib 1.1.2 auf GitHub](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2)
 
 ## Was ist noch offen?
 
@@ -36,11 +52,3 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 ## English summary
 
 I’m working on a free, unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. I’ve integrated JavaLoc into the translation. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
-
-## Danksagung
-
-Danke, Alex, für dieses großartige Spiel!
-
-## Freiwillige Unterstützung
-
-Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen [Kaffee auf Ko-fi](https://ko-fi.com/starsectordeutschmod). Die Übersetzung bleibt selbstverständlich kostenlos.
