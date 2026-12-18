@@ -18,9 +18,9 @@ Die Übersetzung bleibt selbstverständlich kostenlos.
 
 ## Die Weihnachtsbeta ausprobieren
 
-Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat. 
+Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat.
 
-Nach der Freigabe findest du unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) im Abschnitt **Assets** das Spielerpaket mit diesem Dateinamen.
+Wähle unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) die Weihnachtsbeta 1. Lade im Abschnitt **Assets** diese Datei herunter.
 
 `Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip`
 
@@ -51,4 +51,4 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on a free, unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. I’ve integrated JavaLoc into the translation. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
+I’m working on a free, unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.

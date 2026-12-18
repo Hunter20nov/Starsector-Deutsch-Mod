@@ -14,13 +14,9 @@ Die Weihnachtsbeta 1 ist für **Starsector 0.98.5a-RC10** und [Original-PatchLib
 
 Bei einer normalen Starsector-Installation musst du nichts ändern. Nur wenn du Starsector nachträglich auf **Java 25 oder höher** umgestellt hast, betrifft dich eine bekannte Inkompatibilität mit PatchLib 1.1.2. Laut [Dokumentation von Lukas04](https://github.com/Lukas22041/PatchLib/blob/1.1.2/README.md) behebt die Mod **Fast Rendering** dieses Problem.
 
-## Wo ist JavaLoc im Launcher?
-
-Ich habe JavaLoc direkt in **Starsector Deutsch** integriert. Für die Übersetzung aktivierst du **PatchLib** und **Starsector Deutsch**. Siehst du zusätzlich einen eigenen JavaLoc-Eintrag, kann noch eine ältere Kopie installiert sein. Folge dann den [Hinweisen zur Aktualisierung](Installation.md).
-
 ## Warum erscheint die Übersetzung nicht?
 
-Verwende das Spielerpaket mit `RC10-Integriert.zip` am Ende des Dateinamens. Nach dem Entpacken sollte der Ordner `Starsector-Deutsch` direkt in `mods` liegen. Falls du über **Code → Download ZIP** nur die Dokumentation heruntergeladen hast, findest du in der [Anleitung](Installation.md) den richtigen Dateinamen.
+Aktiviere im Launcher **PatchLib** und **Starsector Deutsch**. Verwende das Spielerpaket mit `RC10-Integriert.zip` am Ende des Dateinamens. Nach dem Entpacken sollte der Ordner `Starsector-Deutsch` direkt in `mods` liegen. Falls du über **Code → Download ZIP** nur die Dokumentation heruntergeladen hast, findest du in der [Anleitung](Installation.md) den richtigen Dateinamen.
 
 ## Was kann mir beim Spielen auffallen?
 
