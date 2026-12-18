@@ -18,7 +18,7 @@ Die Übersetzung bleibt selbstverständlich kostenlos.
 
 ## Die Weihnachtsbeta ausprobieren
 
-Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat. **JavaLoc ist vollständig integriert.** Du musst es weder separat installieren noch aktivieren.
+Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat. 
 
 Nach der Freigabe findest du unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) im Abschnitt **Assets** das Spielerpaket mit diesem Dateinamen.
 
