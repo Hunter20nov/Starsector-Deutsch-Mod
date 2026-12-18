@@ -12,7 +12,9 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der 
 
 Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen Kaffee auf Ko-fi.
 
-**[☕ Spendiere mir einen Kaffee](https://ko-fi.com/starsectordeutschmod)**
+Die Übersetzung steht allen Spielern kostenlos zur Verfügung. Eine Unterstützung über Ko-fi ist rein freiwillig.
+
+[**☕ Spendiere mir einen Kaffee**](https://ko-fi.com/starsectordeutschmod)
 
 ## Die Weihnachtsbeta ausprobieren
 
@@ -49,4 +51,4 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on an unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
+I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
