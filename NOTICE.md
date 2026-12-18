@@ -1,11 +1,11 @@
-# Projekthinweise und Danksagung
+# Projekthinweise
 
-Starsector ist ein Spiel von Fractal Softworks. Starsector Deutsch ist ein unabhängiges, inoffizielles Community-Projekt. Zum Spielen benötigst du eine eigene Installation des Grundspiels.
+Starsector ist ein Spiel von Fractal Softworks. Für die Übersetzung benötigst du eine eigene Installation des Grundspiels.
 
-Wir entwickeln die deutsche Datenmod und die JavaLoc-Komponente für zusätzliche Texte der Benutzeroberfläche.
+**Starsector Deutsch** ist mein unabhängiges, kostenloses und inoffizielles Übersetzungsprojekt. Ich habe JavaLoc entwickelt, um auch Texte übersetzen zu können, die das Spiel direkt im Programm erzeugt. In der Weihnachtsbeta 1 ist JavaLoc Teil der deutschen Mod.
 
 ## PatchLib
 
-Vielen Dank an Lukas04 für die Entwicklung von [PatchLib](https://github.com/Lukas22041/PatchLib). Die Originalbibliothek wird separat angeboten. Welche Version du brauchst, steht in den Hinweisen zur jeweiligen Beta.
+Danke an Lukas04 für die Entwicklung von PatchLib! Für die Weihnachtsbeta 1 benötigst du [Original-PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). Die Bibliothek beziehst du separat beim Entwickler.
 
-[PatchLib-Versionen beim Entwickler](https://github.com/Lukas22041/PatchLib/releases) · [Zurück zur Startseite](README.md)
+[Installation](docs/Installation.md) · [Startseite](README.md)

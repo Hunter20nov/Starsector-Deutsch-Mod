@@ -1,26 +1,23 @@
-# Feedback geben
+# Hilf mir bei Starsector Deutsch
 
-Danke, dass du uns bei der Verbesserung von Starsector Deutsch hilfst. Auch wenn du keine bessere Formulierung parat hast, hilft uns der Hinweis auf eine unklare Stelle.
+Danke, dass du die Weihnachtsbeta ausprobierst! Auch wenn du selbst keine bessere Übersetzung parat hast, hilft mir ein Hinweis auf eine unklare Stelle.
 
-## So erstellst du eine Meldung
+## Was ist dir aufgefallen?
 
-1. Suche unter [Issues](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues) nach einem Stichwort aus der Anzeige oder der Fehlermeldung. Für einen Beitrag benötigst du ein GitHub-Konto.
-2. Ergänze einen vorhandenen Bericht, wenn er dasselbe Problem beschreibt. Entferne bei Bedarf den Filter für offene Meldungen, um auch abgeschlossene Fälle zu finden.
-3. Für ein neues Thema wähle **New issue** und das passende Formular. Bitte beschreibe pro Meldung ein Thema.
+Schau kurz in die [vorhandenen Meldungen](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues). Falls du dein Problem dort schon findest, kannst du den Bericht ergänzen. Für eine neue Meldung wähle eines der beiden Formulare. Du brauchst dafür ein GitHub-Konto.
 
-| Formular | Wofür eignet es sich? |
-| --- | --- |
-| **Text und Darstellung** | Übersetzungsfehler, englische oder fehlende Texte, abgeschnittene Anzeigen und Verbesserungsvorschläge |
-| **Technik und Mods** | Installationsprobleme, Abstürze, Fehlermeldungen und Konflikte mit anderen Mods |
+### [Text und Darstellung](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=text.yml)
 
-## Was hilft uns besonders?
+Hier kannst du mir englische Textreste, Rechtschreib- und Grammatikfehler, unverständliche oder unpassende Übersetzungen und abgeschnittene Texte melden.
 
-Nenne die Versionen von Spiel, Übersetzung und PatchLib. Beschreibe den Weg zur betroffenen Stelle so kurz und genau wie möglich. Bei einem Dialog helfen die Gesprächssituation und die zuletzt gewählte Antwort. Bei einer abgeschnittenen Anzeige helfen Auflösung und UI-Skalierung.
+Am besten nennst du mir ein paar Wörter aus dem Text und die Stelle, an der er erscheint. Bei einem Dialog hilft mir auch die Antwort, die du vorher gewählt hast.
 
-## Schütze deine Daten
+### [Technik und Mods](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=technik.yml)
 
-Behandle jede Meldung wie einen öffentlichen Beitrag. Screenshots sind freiwillig. Schneide sie auf die betroffene Stelle zu und entferne Namen, Kontaktdaten und private Verzeichnispfade aus Bild und Text.
+Hier kannst du mir Installationsprobleme, technische Fehler, Abstürze und Konflikte mit anderen Mods melden. Beschreibe kurz, was du unmittelbar davor gemacht hast. Wenn du eine beteiligte Mod kennst, nenne mir bitte ihren Namen und die Version.
 
-Lade keine Spielstände, vollständigen Logdateien oder Spieldateien hoch. Bei technischen Fehlern genügen zunächst wenige bereinigte Zeilen aus der Fehlermeldung.
+## Screenshots und Datenschutz
 
-[Hilfe und bekannte Probleme](docs/Hilfe.md) · [Zurück zur Startseite](README.md)
+Ein zugeschnittener Screenshot ist hilfreich und freiwillig. Entferne vor dem Absenden Namen, Kontaktdaten und private Verzeichnispfade aus Bildern und Texten. Teile bitte keine Spielstände, vollständigen Logdateien oder Spieldateien. Bei einer Fehlermeldung reichen wenige bereinigte Zeilen.
+
+[Hilfe zur Weihnachtsbeta](docs/Hilfe.md) · [Startseite](README.md)

@@ -1,27 +1,26 @@
 # Installation, Aktualisierung und Deinstallation
 
-> [!NOTE]
-> Die Beta ist noch in Vorbereitung. Die Anleitung gilt ab der ersten Veröffentlichung. Die genauen Ordnernamen und Einträge im Launcher ergänzen wir nach dem Test des Spielerpakets.
+Für die **Weihnachtsbeta 1 (v0.181.0)** brauchst du **Starsector 0.98.5a-RC10**. Ich empfehle dir, deine Spielstände vor der Installation und vor jedem Update zu sichern.
 
 ## Installation
 
-1. Lade [PatchLib von Lukas04](https://github.com/Lukas22041/PatchLib/releases) separat herunter, falls du die Mod noch nicht installiert hast. Starsector Deutsch benötigt PatchLib.
-2. Lade die aktuelle Version von [Starsector Deutsch](../README.md) herunter. JavaLoc ist im Paket enthalten.
-3. Entpacke die heruntergeladenen ZIP-Dateien in den Ordner `mods` deiner Starsector-Installation.
-4. Aktiviere die Mods im Starsector-Launcher und starte das Spiel.
+1. Lade [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat herunter und installiere sie, falls du diese Version noch nicht hast.
+2. Lade nach der Freigabe unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) bei der Weihnachtsbeta 1 die Datei `Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip` herunter.
+3. Entpacke die ZIP-Datei in den Ordner `mods` deiner Starsector-Installation.
+4. Aktiviere im Starsector-Launcher **PatchLib** und **Starsector Deutsch** und starte das Spiel.
+
+JavaLoc ist bereits integriert. Du brauchst es weder separat zu installieren noch zu aktivieren.
 
 Viel Spaß mit Starsector auf Deutsch!
 
 ## Aktualisierung
 
 1. Beende Starsector.
-2. Lösche im Ordner `mods` nur die bisherigen Ordner der deutschen Übersetzung.
+2. Verschiebe den bisherigen Ordner `Starsector-Deutsch` aus `mods`. Falls du noch einen separaten JavaLoc-Ordner hast, verschiebe ihn ebenfalls.
 3. Entpacke die neue Version wie bei der ersten Installation.
 
 ## Deinstallation
 
-Entferne die Ordner der deutschen Übersetzung aus dem Ordner `mods`.
+Beende Starsector und entferne den Ordner `Starsector-Deutsch` aus `mods`. PatchLib kannst du installiert lassen, besonders wenn andere Mods sie benötigen.
 
-PatchLib kannst du installiert lassen, besonders wenn andere Mods sie benötigen.
-
-[Änderungen](../CHANGELOG.md) · [Hilfe zu Spielständen und Kompatibilität](Hilfe.md) · [Zurück zur Startseite](../README.md)
+[Hilfe zu Spielständen und Kompatibilität](Hilfe.md) · [Änderungen](../CHANGELOG.md) · [Startseite](../README.md)

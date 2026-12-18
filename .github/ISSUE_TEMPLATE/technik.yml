@@ -1,41 +1,41 @@
 name: "Technik und Mods"
-description: "Melde Installationsprobleme, Abstürze oder Konflikte mit Mods."
+description: "Melde mir Installationsprobleme, technische Fehler, Abstürze oder Mod-Konflikte."
 body:
   - type: "markdown"
     attributes:
-      value: "**Bitte schütze deine Daten.** Screenshots sind freiwillig. Entferne Namen, Kontaktdaten und private Pfade. Keine Spielstände, vollständigen Logs oder Spieldateien anhängen."
+      value: "Danke für deine Hilfe! Bitte entferne Namen, Kontaktdaten und private Pfade. Lade keine Spielstände, vollständigen Logs oder Spieldateien hoch."
   - type: "dropdown"
     id: "art"
     attributes:
-      label: "Thema"
+      label: "Was ist dir aufgefallen?"
       options:
-        - "Technischer Fehler"
-        - "Mod-Kompatibilität"
+        - "Installationsproblem"
+        - "Absturz"
+        - "Problem mit einer anderen Mod"
+        - "Anderer technischer Fehler"
     validations:
       required: true
   - type: "input"
     id: "versionen"
     attributes:
-      label: "Versionen von Starsector, Starsector Deutsch und PatchLib"
-      description: "Bitte gib alle drei Versionsnummern an. Falls eine fehlt, vermerke das kurz."
-    validations:
-      required: true
-  - type: "textarea"
-    id: "umgebung"
-    attributes:
-      label: "Betriebssystem und aktive Mods"
-      description: "Nenne die Modversionen und, soweit bekannt, die Ladereihenfolge."
+      label: "Welche Versionen verwendest du?"
+      description: "Nenne mir die Versionen von Starsector, Starsector Deutsch und PatchLib, soweit du sie kennst."
     validations:
       required: true
   - type: "textarea"
     id: "bericht"
     attributes:
-      label: "Was passiert und was hattest du erwartet?"
-      description: "Beschreibe die Schritte, den Zeitpunkt und die Häufigkeit. Falls schon bekannt, welche Kombination von Mods löst den Fehler aus?"
+      label: "Wann und wie tritt das Problem auf?"
+      description: "Was hast du zuletzt gemacht? Was hast du erwartet und was ist stattdessen passiert? Bei einem Absturz hilft mir auch der genaue Zeitpunkt im Spielablauf."
     validations:
       required: true
   - type: "textarea"
+    id: "umgebung"
+    attributes:
+      label: "Betriebssystem und beteiligte Mods (optional)"
+      description: "Wenn du einen Konflikt vermutest, nenne mir bitte die Mod und möglichst auch ihre Version."
+  - type: "textarea"
     id: "zusatz"
     attributes:
-      label: "Bereinigter Fehlerauszug oder Screenshot (optional)"
-      description: "Wenige Zeilen rund um die Fehlermeldung reichen aus. Bitte prüfe auch den Bildausschnitt auf private Angaben."
+      label: "Screenshot oder kurzer Fehlerauszug (optional)"
+      description: "Ein zugeschnittenes Bild oder wenige bereinigte Zeilen aus der Fehlermeldung reichen aus."

@@ -1,42 +1,46 @@
 # Starsector Deutsch
 
-**Kostenlose, inoffizielle deutsche Übersetzung des Starsector-Grundspiels**
+**Weihnachtsbeta 1 · v0.181.0 · Starsector 0.98.5a-RC10**
 
-Wir möchten, dass du vom ersten Auftrag bis zur Verwaltung deiner Kolonien auf Deutsch spielen kannst. Dafür übersetzen wir die Spieldaten und entwickeln mit **JavaLoc** eine eigene Komponente für Texte, die das Spiel direkt im Programm erzeugt.
+Ob du gerade deinen ersten Frachter kaufst oder schon eine ganze Kolonie versorgst, ich möchte, dass du Starsector über die Weihnachtsfeiertage auf Deutsch erleben kannst. Dafür habe ich bereits große Teile des Grundspiels übersetzt, darunter Dialoge, Menüs, Handelsanzeigen und Beschreibungen von Schiffen und Ausrüstung.
 
-> [!NOTE]
-> **Die erste öffentliche Beta ist in Vorbereitung.** Eine geschlossene Testphase ist nicht geplant. Es gibt noch keinen Download und keinen festen Veröffentlichungstermin.
+Starsector Deutsch ist meine kostenlose, inoffizielle Übersetzung des Grundspiels. Mit der Weihnachtsbeta kannst du die bisherige Fassung ausprobieren, während ich die Texte weiter überarbeite.
 
-[Installation und Updates](docs/Installation.md) · [Hilfe und Kompatibilität](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
+[Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
-## Was wird übersetzt?
+## Die Weihnachtsbeta ausprobieren
 
-Wir arbeiten unter anderem an Dialogen und Missionen, Menüs, Handelsanzeigen sowie Beschreibungen von Schiffen und Ausrüstung. Übersetzungen weiterer Mods sind als eigenständige Projekte vorgesehen.
+Du brauchst **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). **JavaLoc ist vollständig integriert.** Du musst es weder separat installieren noch aktivieren.
 
-## Was brauche ich für die Beta?
+Nach der Freigabe findest du unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) im Abschnitt **Assets** das Spielerpaket mit diesem Dateinamen.
 
-| Bestandteil | Bezugsquelle |
-| --- | --- |
-| Starsector | Du benötigst eine eigene Installation des Grundspiels. Wir entwickeln derzeit für **0.98.5a-RC10**. |
-| Starsector Deutsch | Das geplante Spieler-ZIP enthält unsere Datenmod und JavaLoc. |
-| PatchLib | Die Originalbibliothek erhältst du separat bei [Lukas04 auf GitHub](https://github.com/Lukas22041/PatchLib/releases). Die benötigte Version geben wir zur Beta an. |
+`Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip`
 
-## Wo finde ich später den Download?
+Die automatisch erzeugten Archive **Source code** und **Code → Download ZIP** enthalten nur die Dateien dieser Projektseite. Sichere vor der Installation und vor jedem Update deine Spielstände. Die [kurze Anleitung](docs/Installation.md) führt dich durch die Installation.
 
-1. Öffne auf dieser Projektseite **Releases** und wähle die Beta für deine Spielversion.
-2. Klappe **Assets** auf. Dort findest du die Dateien der jeweiligen Version.
-3. Lade das in der Beschreibung genannte **Spieler-ZIP** herunter und folge der [Installationsanleitung](docs/Installation.md).
+## Was ist noch offen?
 
-Die Archive **Source code** und **Code → Download ZIP** enthalten die Dateien dieser Projektseite. Das Spielerpaket wird separat angehängt.
+Ich gehe die Übersetzung noch einmal gründlich durch. Dafür rechne ich derzeit mit mindestens zwei bis drei weiteren Wochen. Das ist eine Einschätzung, kein fester Fertigstellungstermin.
 
-## Wie kann ich helfen?
+Du kannst noch auf englische Textreste, ungewöhnliche Formulierungen oder abgeschnittene Anzeigen stoßen. In meinem Kurztest konnte ich das Spiel starten und einen bestehenden Spielstand laden. Was das für deine Kampagne bedeutet, findest du in der [Hilfe](docs/Hilfe.md).
 
-Ein Dialog klingt unnatürlich, eine Zeile bleibt englisch oder ein Preis wird abgeschnitten? Beschreibe kurz, wie du zur betroffenen Anzeige gelangt bist. In den [Hinweisen für Fehlermeldungen](CONTRIBUTING.md) findest du das passende Formular und Tipps zum Datenschutz.
+## Hilf mir beim Feinschliff
+
+Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende einer Zeile? Sag mir gern, wo dir etwas aufgefallen ist. Ein kurzer Hinweis reicht oft schon. Ein zugeschnittener Screenshot ist willkommen, aber freiwillig.
+
+- [Text oder Darstellung melden](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=text.yml) für englische Stellen, Rechtschreibung, Grammatik, unklare Übersetzungen und abgeschnittene Texte.
+- [Technisches Problem melden](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=technik.yml) für Fehler, Abstürze und Probleme mit anderen Mods.
+
+[Hinweise zum Datenschutz](CONTRIBUTING.md) · [Projekthinweise](NOTICE.md)
 
 ## English summary
 
-Starsector Deutsch is a free, unofficial German translation of the Starsector base game. We plan to launch directly into a public beta. The package will include our data mod and JavaLoc. Original PatchLib will be a separate download. No build is available yet. Translations of other mods are planned as separate projects.
+I’m working on a free, unofficial German translation of the Starsector base game. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. I’ve integrated JavaLoc into the translation. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
 
----
+## Danksagung
 
-[Projekthinweise und Danksagung](NOTICE.md)
+Danke, Alex, für dieses großartige Spiel!
+
+## Freiwillige Unterstützung
+
+Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen [Kaffee auf Ko-fi](https://ko-fi.com/starsectordeutschmod). Die Übersetzung bleibt selbstverständlich kostenlos.

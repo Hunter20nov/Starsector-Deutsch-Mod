@@ -1,7 +1,13 @@
 # Änderungen
 
-Bisher ist keine öffentliche Version erschienen.
+## Weihnachtsbeta 1 · v0.181.0
 
-Ab der ersten Beta findest du hier für jede Version das Veröffentlichungsdatum, neue Übersetzungen, sprachliche Verbesserungen und behobene Fehler. Änderungen an den Voraussetzungen und besondere Schritte beim Update führen wir beim jeweiligen Eintrag auf.
+Für meine erste öffentliche Beta habe ich große Teile des Grundspiels ins Deutsche übersetzt. Dazu gehören Dialoge, Menüs, Handelsanzeigen und Beschreibungen von Schiffen und Ausrüstung.
 
-[Kompatibilität und bekannte Probleme](docs/Hilfe.md) · [Aktualisierung](docs/Installation.md) · [Zurück zur Startseite](README.md)
+- **Spielversion** – Starsector 0.98.5a-RC10
+- **Übersetzung** – Ich habe JavaLoc in Starsector Deutsch integriert. Im Launcher brauchst du dafür keinen eigenen JavaLoc-Eintrag.
+- **Abhängigkeit** – [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) installierst du separat.
+
+Ich überarbeite die Texte weiter. Englische Stellen, ungewöhnliche Formulierungen und abgeschnittene Anzeigen können noch vorkommen.
+
+[Installation und Aktualisierung](docs/Installation.md) · [Hinweise zu Spielständen](docs/Hilfe.md) · [Feedback geben](CONTRIBUTING.md) · [Startseite](README.md)

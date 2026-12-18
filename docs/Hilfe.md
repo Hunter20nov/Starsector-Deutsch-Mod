@@ -1,29 +1,29 @@
-# Kompatibilität, bekannte Probleme und häufige Fragen
+# Hilfe zur Weihnachtsbeta 1
 
-## Welche Spielversion wird unterstützt?
+## Kann ich mit meiner bisherigen Kampagne weiterspielen?
 
-Wir entwickeln für **Starsector 0.98.5a-RC10**. Die getestete Kombination aus Spielversion, Übersetzung und PatchLib geben wir für jede Beta gesondert an.
+Ich berücksichtige bestehende Spielstände bei der Entwicklung. In meinem persönlichen Kurztest mit **Starsector Deutsch v0.181.0** konnte ich Starsector starten und einen bestehenden Spielstand laden. Damit ist die Stabilität längerer Kampagnen oder anderer Mod-Kombinationen noch offen. Ich kann dir auch für künftige Updates keine vollständige Kompatibilität garantieren.
 
-## Welche Probleme sind bekannt?
+Sichere deine Spielstände vor der Installation und vor jedem Update. Lass alle Mods aktiv, die deine Kampagne benötigt. Wenn du die Übersetzung ausprobierst, speichere zunächst auf einem neuen Speicherplatz. Falls Starsector beim Laden eine fehlende Mod meldet, behalte den ursprünglichen Spielstand und prüfe deine bisherige Modauswahl.
 
-Bisher gibt es keine öffentliche Beta mit einer eigenen Fehlerliste. Wie sich die Übersetzung mit anderen Mods verträgt und ob bestehende Spielstände nach einem Wechsel weiterverwendet werden können, ist noch offen.
+## Welche Versionen brauche ich?
 
-Sichere deine Spielstände vor Änderungen und teste einen Wechsel nur mit einer Kopie. Bewahre die ursprüngliche Modauswahl und die dazugehörigen Versionen auf.
+Die Weihnachtsbeta 1 ist für **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) vorgesehen. Ist diese PatchLib-Version schon installiert, kannst du sie auch für die Übersetzung verwenden.
 
-## Warum finde ich keinen Download?
+## Wo ist JavaLoc im Launcher?
 
-Das kostenlose Spielerpaket ist noch in Vorbereitung. Auf der [Startseite](../README.md) erklären wir, wo du es nach der Veröffentlichung findest.
+Ich habe JavaLoc direkt in **Starsector Deutsch** integriert. Für die Übersetzung aktivierst du **PatchLib** und **Starsector Deutsch**. Siehst du zusätzlich einen eigenen JavaLoc-Eintrag, kann noch eine ältere Kopie installiert sein. Folge dann den [Hinweisen zur Aktualisierung](Installation.md).
 
-## Muss ich PatchLib zusätzlich herunterladen?
+## Warum erscheint die Übersetzung nicht?
 
-Ja, sofern die benötigte Version noch fehlt. Prüfe zuerst, ob eine andere Mod die Bibliothek bereits verwendet. Einzelheiten stehen in der [Installationsanleitung](Installation.md).
+Verwende das Spielerpaket mit `RC10-Integriert.zip` am Ende des Dateinamens. Nach dem Entpacken sollte der Ordner `Starsector-Deutsch` direkt in `mods` liegen. Falls du über **Code → Download ZIP** nur die Dokumentation heruntergeladen hast, findest du in der [Anleitung](Installation.md) den richtigen Dateinamen.
 
-## Werden weitere Mods übersetzt?
+## Was kann mir beim Spielen auffallen?
 
-Dieses Projekt konzentriert sich auf das Grundspiel. Übersetzungen zusätzlicher Mods sind als getrennte Projekte vorgesehen.
+Einzelne Texte können noch englisch sein, ungewohnt klingen oder über den Rand eines Fensters hinausreichen. Ich freue mich auch über Hinweise auf Rechtschreib- und Grammatikfehler. Beschreibe mir die Stelle gern im [Formular für Text und Darstellung](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=text.yml).
 
-## Was mache ich bei englischen Texten?
+## Was ist mit anderen Mods?
 
-Prüfe, ob die Stelle zu einer weiteren Mod gehören könnte. Falls du unsicher bist, nenne die aktiven Mods und den Weg zur Anzeige in deiner [Meldung](../CONTRIBUTING.md).
+Ich übersetze hier das Grundspiel. Übersetzungen weiterer Mods plane ich als eigene Projekte. Falls ein Problem nur zusammen mit einer anderen Mod auftritt, nenne mir im [Formular für technische Fehler](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=technik.yml) bitte ihren Namen und möglichst auch die Version.
 
-[Änderungen](../CHANGELOG.md) · [Zurück zur Startseite](../README.md)
+[Feedback und Datenschutz](../CONTRIBUTING.md) · [Änderungen](../CHANGELOG.md) · [Startseite](../README.md)

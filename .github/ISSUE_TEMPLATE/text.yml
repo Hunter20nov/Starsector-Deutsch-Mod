@@ -1,42 +1,37 @@
 name: "Text und Darstellung"
-description: "Melde eine Textstelle oder schlage eine Verbesserung vor."
+description: "Zeig mir englische, fehlerhafte, unklare oder abgeschnittene Texte."
 body:
   - type: "markdown"
     attributes:
-      value: "**Bitte schütze deine Daten.** Screenshots sind freiwillig. Entferne Namen, Kontaktdaten und private Pfade. Keine Spielstände, vollständigen Logs oder Spieldateien anhängen."
+      value: "Danke für deine Hilfe! Bitte entferne Namen, Kontaktdaten und private Pfade. Lade keine Spielstände, vollständigen Logs oder Spieldateien hoch."
   - type: "dropdown"
     id: "art"
     attributes:
-      label: "Thema"
+      label: "Was ist dir aufgefallen?"
       options:
-        - "Übersetzungsfehler"
-        - "Fehlender oder englischer Text"
-        - "Darstellungsfehler"
+        - "Englischer Text"
+        - "Rechtschreibung oder Grammatik"
+        - "Unklare oder unpassende Übersetzung"
+        - "Abgeschnittener Text oder anderer Darstellungsfehler"
         - "Verbesserungsvorschlag"
     validations:
       required: true
   - type: "input"
     id: "versionen"
     attributes:
-      label: "Versionen von Starsector, Starsector Deutsch und PatchLib"
-      description: "Bitte gib alle drei Versionsnummern an. Falls eine fehlt, vermerke das kurz."
-    validations:
-      required: true
-  - type: "input"
-    id: "umgebung"
-    attributes:
-      label: "Fundstelle und Weg zur Anzeige"
-      description: "In welcher Ansicht oder Gesprächssituation tritt das Problem auf? Nenne nach Möglichkeit auch beteiligte Mods."
+      label: "Welche Version von Starsector Deutsch spielst du?"
+      description: "Zum Beispiel Weihnachtsbeta 1 (v0.181.0). Falls du die Version nicht kennst, schreib einfach „unbekannt“."
     validations:
       required: true
   - type: "textarea"
     id: "bericht"
     attributes:
-      label: "Was fällt dir auf?"
-      description: "Nenne den kurzen Wortlaut und beschreibe den Fehler oder deinen Vorschlag. Bei Darstellungsfehlern ergänze bitte Auflösung und UI-Skalierung."
+      label: "Wo ist dir die Stelle begegnet und was stimmt dort nicht?"
+      description: "Nenne mir das Menü oder die Gesprächssituation und ein paar Wörter aus dem Text. Einen eigenen Vorschlag kannst du gern ergänzen."
     validations:
       required: true
   - type: "textarea"
     id: "zusatz"
     attributes:
-      label: "Zugeschnittener Screenshot oder weitere Hinweise (optional)"
+      label: "Screenshot oder weitere Hinweise (optional)"
+      description: "Bei abgeschnittenem Text helfen mir ein zugeschnittener Screenshot, deine Auflösung und die Größe der Benutzeroberfläche."
