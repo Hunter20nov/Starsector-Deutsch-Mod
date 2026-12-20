@@ -8,6 +8,18 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der 
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
+## 🧩 Deutsche Sprachpakete für Mods
+
+Neben der weiteren Verbesserung der Grundspielübersetzung arbeite ich auch an deutschen Sprachpaketen für ausgewählte Mods.
+
+Derzeit befinden sich folgende Projekte in Vorbereitung beziehungsweise Erprobung:
+
+- **AdvancedGunneryControl – Clanker Fork** – In Erprobung
+- **Stellar Network Revamped** – In Erprobung
+- **Nexerelin** – In Vorbereitung
+
+Die Sprachpakete sollen später auf einer eigenen Addons-Seite zur Verfügung stehen. Derzeit sind noch keine Downloads verfügbar.
+
 ## Freiwillige Unterstützung
 
 Wenn dir die deutsche Übersetzung gefällt und du meine Arbeit unterstützen möchtest, freue ich mich über einen Kaffee auf Ko-fi.
@@ -52,3 +64,15 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 ## English summary
 
 I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
+
+### 🧩 German Language Packs for Mods
+
+Alongside my ongoing work on the German translation of the base game, I’m also working on German language packs for selected mods.
+
+The following projects are currently in preparation or testing:
+
+- **AdvancedGunneryControl – Clanker Fork** – In testing
+- **Stellar Network Revamped** – In testing
+- **Nexerelin** – In preparation
+
+I plan to make these language packs available on a dedicated add-ons page. No downloads are available yet.
