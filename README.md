@@ -10,7 +10,7 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der 
 
 ## 🧩 Deutsche Sprachpakete für Mods
 
-Neben der weiteren Verbesserung der Grundspielübersetzung arbeite ich auch an deutschen Sprachpaketen für ausgewählte Mods.
+Neben der weiteren Verbesserung der Grundspielübersetzung arbeite ich auch an deutschen Sprachpaketen für Starsector-Mods.
 
 Derzeit befinden sich folgende Projekte in Vorbereitung beziehungsweise Erprobung:
 
@@ -67,7 +67,7 @@ I’m working on an unofficial German translation of the Starsector base game. T
 
 ### 🧩 German Language Packs for Mods
 
-Alongside my ongoing work on the German translation of the base game, I’m also working on German language packs for selected mods.
+Alongside my ongoing work on the German translation of the base game, I’m also working on German language packs for Starsector mods.
 
 The following projects are currently in preparation or testing:
 
