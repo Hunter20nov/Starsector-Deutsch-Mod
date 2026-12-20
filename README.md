@@ -12,13 +12,15 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der 
 
 Neben der weiteren Verbesserung der Grundspielübersetzung arbeite ich auch an deutschen Sprachpaketen für Starsector-Mods.
 
-Derzeit befinden sich folgende Projekte in Vorbereitung beziehungsweise Erprobung:
+Die ersten beiden Sprachpakete stehen euch bereits als öffentliche Beta zur Verfügung.
 
-- **AdvancedGunneryControl – Clanker Fork** – In Erprobung
-- **Stellar Network Revamped** – In Erprobung
+- **AdvancedGunneryControl – Clanker Fork** – Deutsch v0.1.1
+- **Stellar Network Revamped** – Deutsch v0.1.2
 - **Nexerelin** – In Vorbereitung
 
-Die Sprachpakete sollen später auf einer eigenen Addons-Seite zur Verfügung stehen. Derzeit sind noch keine Downloads verfügbar.
+Die jeweilige Originalmod und ihre Bibliotheken benötigt ihr separat. Die deutsche Grundspielübersetzung ist für die beiden verfügbaren Sprachpakete optional.
+
+[**📥 Zu den deutschen Sprachpaketen und Downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
 
 ## Freiwillige Unterstützung
 
@@ -69,10 +71,12 @@ I’m working on an unofficial German translation of the Starsector base game. T
 
 Alongside my ongoing work on the German translation of the base game, I’m also working on German language packs for Starsector mods.
 
-The following projects are currently in preparation or testing:
+The first two language packs are now available as public betas.
 
-- **AdvancedGunneryControl – Clanker Fork** – In testing
-- **Stellar Network Revamped** – In testing
+- **AdvancedGunneryControl – Clanker Fork** – German v0.1.1
+- **Stellar Network Revamped** – German v0.1.2
 - **Nexerelin** – In preparation
 
-I plan to make these language packs available on a dedicated add-ons page. No downloads are available yet.
+Each language pack requires the original mod and its libraries. The German base game translation is optional for both available language packs.
+
+[**📥 German language packs and downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
