@@ -1,0 +1,11 @@
+{
+  "modName": "Starsector Deutsch",
+  "masterVersionFile": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Mod/main/versions/starsector_german_localization_test.version",
+  "modVersion": {
+    "major": 0,
+    "minor": 182,
+    "patch": 0
+  },
+  "directDownloadURL": "https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip",
+  "changelogURL": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Mod/main/versions/starsector_german_localization_test.md"
+}
