@@ -1,10 +1,16 @@
 # Starsector Deutsch
 
-**Weihnachtsbeta 1 · v0.181.0 · Starsector 0.98.5a-RC10**
+Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Beta 2 bringt überarbeitete Dialoge und Missionstexte, präzisere Angaben zu Fähigkeiten und übersichtlichere Anzeigen in Menüs und auf der Karte.
 
-Ob du gerade deinen ersten Frachter kaufst oder schon eine ganze Kolonie versorgst, ich möchte, dass du Starsector über die Weihnachtsfeiertage auf Deutsch erleben kannst. Dafür habe ich bereits große Teile des Grundspiels übersetzt, darunter Dialoge, Menüs, Handelsanzeigen und Beschreibungen von Schiffen und Ausrüstung.
+## 📥 Starsector Deutsch – Grundspiel
 
-Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Mit der Weihnachtsbeta kannst du die bisherige Fassung ausprobieren, während ich die Texte weiter überarbeite.
+| Spielversion | Installation | DE-Version | Status | Download |
+| --- | --- | --- | --- | --- |
+| 0.98.5a-RC10 | [Anleitung](docs/Installation.md#installation) | [0.182.0](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/tag/v0.182.0-beta.2) | Öffentliche Beta 2 | [**📥 Starsector Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip) |
+
+**Du brauchst zusätzlich [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2).** JavaLoc ist bereits enthalten.
+
+Wenn du die Weihnachtsbeta 1 spielst, [installiere Beta 2 einmalig manuell](docs/Installation.md#aktualisierung). Wir empfehlen, vor der Installation, Aktualisierung oder Entfernung von Mods eine Sicherung deiner Spielstände anzulegen.
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
@@ -30,15 +36,14 @@ Die Übersetzung steht allen Spielern kostenlos zur Verfügung. Eine Unterstütz
 
 [**☕ Spendiere mir einen Kaffee**](https://ko-fi.com/starsectordeutschmod)
 
-## Die Weihnachtsbeta ausprobieren
+## Was ist neu in Beta 2?
 
-Du brauchst **Starsector 0.98.5a-RC10**. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat.
+- **Dialoge und Missionen** – Ich habe viele Gespräche überarbeitet. Anreden passen besser zur jeweiligen Person, und die Antworten machen deutlicher, was du als Nächstes tun kannst.
+- **Fähigkeiten und Spielmechanik** – Beschreibungen geben genauer an, wie sich Boni auswirken. Bei „Massenguttransport“ ist zum Beispiel von zwei zusätzlichen Schubstufen die Rede. Auch Angaben zu Beiträgen und Zahlungen sind klarer.
+- **Benutzeroberfläche** – Bei der Bergung und im Ressourcenfenster sind Bezeichnungen verständlicher. Zahlen, Einheiten und Hervorhebungen lassen sich leichter zuordnen.
+- **Karte und Begriffe** – Viele Planeten, Stationen und Sprungpunkte tragen jetzt einheitlichere deutsche Bezeichnungen. Auf der Karte findest du zum Beispiel den „Jangala-Sprungpunkt“.
 
-Wähle unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) die Weihnachtsbeta 1. Lade im Abschnitt **Assets** diese Datei herunter.
-
-`Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip`
-
-Die automatisch erzeugten Archive **Source code** und **Code → Download ZIP** enthalten nur die Dateien dieser Projektseite. Sichere vor der Installation und vor jedem Update deine Spielstände. Die [kurze Anleitung](docs/Installation.md) führt dich durch die Installation.
+Das Paket enthält ein eigenes Mod-Icon und die Dateien für die Versionsprüfung mit TriOS. Einzelne Kartennamen und andere Texte können noch englische Wörter enthalten. Weitere Hinweise findest du in der [Hilfe](docs/Hilfe.md).
 
 ## Danksagung
 
@@ -47,12 +52,6 @@ Ein herzliches Dankeschön an **Alex** und **Fractal Softworks** für dieses gro
 Vielen Dank auch an **Lukas04** für die Entwicklung von PatchLib, die einen wichtigen Beitrag zur technischen Umsetzung dieser Übersetzung leistet.
 
 [PatchLib im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0) · [PatchLib 1.1.2 auf GitHub](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2)
-
-## Was ist noch offen?
-
-Ich gehe die Übersetzung noch einmal gründlich durch. Dafür rechne ich derzeit mit mindestens zwei bis drei weiteren Wochen. Das ist eine Einschätzung, kein fester Fertigstellungstermin.
-
-Du kannst noch auf englische Textreste, ungewöhnliche Formulierungen oder abgeschnittene Anzeigen stoßen. In meinem Kurztest konnte ich das Spiel starten und einen bestehenden Spielstand laden. Was das für deine Kampagne bedeutet, findest du in der [Hilfe](docs/Hilfe.md).
 
 ## Hilf mir beim Feinschliff
 
@@ -65,7 +64,11 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Christmas Beta 1 (v0.181.0) is for Starsector 0.98.5a-RC10. You’ll need to install the original PatchLib 1.1.2 separately. Please back up your saves before installing or updating. I’d love to hear about any text or technical issues you encounter.
+I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Beta 2 (v0.182.0) is for Starsector 0.98.5a-RC10. It improves dialogue, mission text, ability descriptions, interface labels and map names. Some English text may still appear.
+
+Install [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separately. JavaLoc is included. If you’re switching from Christmas Beta 1, install Beta 2 manually. We recommend backing up your saves before installing, updating or removing mods.
+
+[**📥 Download Beta 2 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip)
 
 ### 🧩 German Language Packs for Mods
 

@@ -1,26 +1,30 @@
 # Installation, Aktualisierung und Deinstallation
 
-Für die **Weihnachtsbeta 1 (v0.181.0)** brauchst du **Starsector 0.98.5a-RC10**. Ich empfehle dir, deine Spielstände vor der Installation und vor jedem Update zu sichern.
+Für **Starsector Deutsch · Beta 2 (v0.182.0)** brauchst du **Starsector 0.98.5a-RC10**. JavaLoc ist bereits enthalten.
+
+Wir empfehlen, vor der Installation, Aktualisierung oder Entfernung von Mods eine Sicherung deiner Spielstände anzulegen.
 
 ## Installation
 
-1. Lade [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat herunter und installiere sie, falls du diese Version noch nicht hast.
-2. Lade unter [Releases](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases) bei der Weihnachtsbeta 1 die Datei `Starsector-Deutsch-Weihnachtsbeta-1-RC10-Integriert.zip` herunter.
-3. Entpacke die ZIP-Datei in den Ordner `mods` deiner Starsector-Installation.
-4. Aktiviere im Starsector-Launcher **PatchLib** und **Starsector Deutsch** und starte das Spiel.
-
-Weitere Hinweise von Lukas04 findest du im [PatchLib-Beitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0).
+1. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat, falls du diese Version noch nicht hast.
+2. Lade [**Starsector Deutsch · Beta 2 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip) herunter.
+3. Entpacke die ZIP-Datei in den Ordner `mods` deiner Starsector-Installation. Darin liegt anschließend der Ordner `Starsector-Deutsch`.
+4. Aktiviere im Launcher **PatchLib** und **Starsector Deutsch** und starte das Spiel.
 
 Viel Spaß mit Starsector auf Deutsch!
 
+Du findest `Starsector-Deutsch-v0.182.0.zip` auch unter **Assets** auf der [Release-Seite](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/tag/v0.182.0-beta.2). Die Archive **Source code** und **Code → Download ZIP** enthalten nur Projektdateien.
+
 ## Aktualisierung
 
+Der Wechsel von der Weihnachtsbeta 1 auf Beta 2 erfolgt einmalig manuell.
+
 1. Beende Starsector.
-2. Verschiebe den bisherigen Ordner `Starsector-Deutsch` aus `mods`.
-3. Entpacke die neue Version wie bei der ersten Installation.
+2. Verschiebe den bisherigen Ordner `Starsector-Deutsch` an einen sicheren Ort außerhalb von `mods`.
+3. Installiere die neue Version wie [oben beschrieben](#installation). Verwende nur eine Fassung der Übersetzung gleichzeitig.
 
 ## Deinstallation
 
 Beende Starsector und entferne den Ordner `Starsector-Deutsch` aus `mods`. PatchLib kannst du installiert lassen, besonders wenn andere Mods sie benötigen.
 
-[Hilfe zu Spielständen und Kompatibilität](Hilfe.md) · [Änderungen](../CHANGELOG.md) · [Startseite](../README.md)
+[Hilfe zu Spielständen und Kompatibilität](Hilfe.md) · [PatchLib im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0) · [Änderungen](../CHANGELOG.md) · [Startseite](../README.md)
