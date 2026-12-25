@@ -45,7 +45,7 @@ Die Übersetzung steht allen Spielern kostenlos zur Verfügung. Eine Unterstütz
 - **Dialoge und Missionen** – Ich habe viele Gespräche überarbeitet. Anreden passen besser zur jeweiligen Person, und die Antworten machen deutlicher, was du als Nächstes tun kannst.
 - **Fähigkeiten und Spielmechanik** – Beschreibungen geben genauer an, wie sich Boni auswirken. Bei „Massenguttransport“ ist zum Beispiel von zwei zusätzlichen Schubstufen die Rede. Auch Angaben zu Beiträgen und Zahlungen sind klarer.
 - **Benutzeroberfläche** – Bei der Bergung und im Ressourcenfenster sind Bezeichnungen verständlicher. Zahlen, Einheiten und Hervorhebungen lassen sich leichter zuordnen.
-- **Karte und Begriffe** – Viele Planeten, Stationen und Sprungpunkte tragen jetzt einheitlichere deutsche Bezeichnungen. Auf der Karte findest du zum Beispiel den „Jangala-Sprungpunkt“.
+- **Karte und Begriffe** – Viele Planeten, Stationen und Sprungpunkte tragen jetzt einheitlichere deutsche Bezeichnungen.“.
 
 Das Paket enthält ein eigenes Mod-Icon und die Dateien für die Versionsprüfung mit TriOS. Einzelne Kartennamen und andere Texte können noch englische Wörter enthalten. Weitere Hinweise findest du in der [Hilfe](docs/Hilfe.md).
 
