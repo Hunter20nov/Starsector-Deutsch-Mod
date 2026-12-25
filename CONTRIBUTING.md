@@ -1,6 +1,6 @@
 # Hilf mir bei Starsector Deutsch
 
-Danke, dass du die Weihnachtsbeta ausprobierst! Auch wenn du selbst keine bessere Übersetzung parat hast, hilft mir ein Hinweis auf eine unklare Stelle.
+Danke, dass du Starsector Deutsch ausprobierst! Auch wenn du selbst keine bessere Übersetzung parat hast, hilft mir ein Hinweis auf eine unklare Stelle.
 
 ## Was ist dir aufgefallen?
 
@@ -20,4 +20,4 @@ Hier kannst du mir Installationsprobleme, technische Fehler, Abstürze und Konfl
 
 Ein zugeschnittener Screenshot ist hilfreich und freiwillig. Entferne vor dem Absenden Namen, Kontaktdaten und private Verzeichnispfade aus Bildern und Texten. Teile bitte keine Spielstände, vollständigen Logdateien oder Spieldateien. Bei einer Fehlermeldung reichen wenige bereinigte Zeilen.
 
-[Hilfe zur Weihnachtsbeta](docs/Hilfe.md) · [Startseite](README.md)
+[Hilfe und Spielstände](docs/Hilfe.md) · [Startseite](README.md)

@@ -20,7 +20,7 @@ body:
     id: "versionen"
     attributes:
       label: "Welche Version von Starsector Deutsch spielst du?"
-      description: "Zum Beispiel Weihnachtsbeta 1 (v0.181.0). Falls du die Version nicht kennst, schreib einfach „unbekannt“."
+      description: "Gib deine installierte Version an, zum Beispiel Beta 2 (v0.182.0). Falls du die Version nicht kennst, schreib einfach „unbekannt“."
     validations:
       required: true
   - type: "textarea"

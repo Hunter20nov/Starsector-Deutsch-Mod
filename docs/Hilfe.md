@@ -2,9 +2,9 @@
 
 ## Kann ich mit meiner bisherigen Kampagne weiterspielen?
 
-Wir empfehlen, vor der Installation, Aktualisierung oder Entfernung von Mods eine Sicherung deiner Spielstände anzulegen.
+Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
-Im Spieltest mit Beta 2 ließ sich eine Kampagne laden, speichern und erneut laden. Wie sich andere Mod-Kombinationen und längere Kampagnen verhalten, kann davon abweichen.
+Im Spieltest mit Beta 2 ließ sich eine Kampagne laden, speichern und erneut laden. Bei längeren Kampagnen oder anderen Mod-Kombinationen kann das Ergebnis abweichen.
 
 Lass alle Mods aktiv, die deine Kampagne benötigt. Speichere beim ersten Versuch auf einem neuen Speicherplatz. Meldet Starsector eine fehlende Mod, behalte den ursprünglichen Spielstand und prüfe deine bisherige Modauswahl.
 

@@ -2,11 +2,11 @@
 
 Für **Starsector Deutsch · Beta 2 (v0.182.0)** brauchst du **Starsector 0.98.5a-RC10**. JavaLoc ist bereits enthalten.
 
-Wir empfehlen, vor der Installation, Aktualisierung oder Entfernung von Mods eine Sicherung deiner Spielstände anzulegen.
+Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
 ## Installation
 
-1. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat, falls du diese Version noch nicht hast.
+1. Beende Starsector. Installiere [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separat, falls du diese Version noch nicht hast.
 2. Lade [**Starsector Deutsch · Beta 2 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip) herunter.
 3. Entpacke die ZIP-Datei in den Ordner `mods` deiner Starsector-Installation. Darin liegt anschließend der Ordner `Starsector-Deutsch`.
 4. Aktiviere im Launcher **PatchLib** und **Starsector Deutsch** und starte das Spiel.

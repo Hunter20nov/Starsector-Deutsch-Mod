@@ -19,7 +19,7 @@ body:
     id: "versionen"
     attributes:
       label: "Welche Versionen verwendest du?"
-      description: "Nenne mir die Versionen von Starsector, Starsector Deutsch und PatchLib, soweit du sie kennst."
+      description: "Nenne mir möglichst die Versionen von Starsector, Starsector Deutsch und PatchLib. Falls du eine Version nicht kennst, schreib „unbekannt“."
     validations:
       required: true
   - type: "textarea"
