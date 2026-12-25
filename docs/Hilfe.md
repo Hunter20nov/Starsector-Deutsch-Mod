@@ -32,6 +32,12 @@ Bei einzelnen Kauf- und Entschlüsselungsoptionen können die Freischaltbedingun
 
 ## Was ist mit anderen Mods?
 
-Deutsche Sprachpakete für Starsector-Mods findest du auf der [Addons-Seite](https://github.com/Hunter20nov/Starsector-Deutsch-Addons). Tritt ein Problem nur zusammen mit einer anderen Mod auf, nenne mir im [Formular für technische Fehler](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=technik.yml) bitte ihren Namen und möglichst auch die Version.
+Auch wenn du Starsector Deutsch richtig installiert hast, können einzelne Texte auf Englisch erscheinen. Andere Mods können eigene Texte hinzufügen oder bereits übersetzte Grundspieltexte ersetzen. So kann etwa eine Station ihren deutschen Namen behalten, während ihre Beschreibung wieder auf Englisch erscheint.
+
+Auf der [Addons-Seite](https://github.com/Hunter20nov/Starsector-Deutsch-Addons) findest du zusätzliche deutsche Sprachpakete. Sie können einen Teil dieser Texte übersetzen. Ich kann die vollständige Kompatibilität mit allen Mods und Mod-Kombinationen nicht garantieren.
+
+## Technische Probleme melden
+
+Tritt ein Problem nur zusammen mit einer anderen Mod auf, nenne mir im [Formular für technische Fehler](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=technik.yml) bitte ihren Namen und möglichst auch die Version.
 
 [Feedback und Datenschutz](../CONTRIBUTING.md) · [Änderungen](../CHANGELOG.md) · [Startseite](../README.md)

@@ -16,7 +16,13 @@ Wenn du die Weihnachtsbeta 1 spielst, [installiere Beta 2 einmalig manuell](docs
 
 ## 🧩 Deutsche Sprachpakete für Mods
 
-Neben dem Grundspiel übersetze ich auch Starsector-Mods. Die ersten beiden Sprachpakete kannst du als öffentliche Beta ausprobieren.
+### Kompatibilität mit anderen Mods
+
+Starsector Deutsch übersetzt das Grundspiel. Andere Mods können eigene englische Texte hinzufügen oder bereits übersetzte Inhalte des Grundspiels ersetzen. Dadurch können einzelne Bezeichnungen, Beschreibungen oder Dialoge wieder auf Englisch erscheinen.
+
+Für ausgewählte Mods biete ich zusätzliche [deutsche Sprachpakete](https://github.com/Hunter20nov/Starsector-Deutsch-Addons) an, um auch diese Inhalte auf Deutsch verfügbar zu machen.
+
+Die ersten beiden Sprachpakete kannst du als öffentliche Beta ausprobieren.
 
 - [**AdvancedGunneryControl – Clanker Fork**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/AdvancedGunneryControl-Clanker-Fork/README.md) – [Deutsch v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2)
 - [**Stellar Network Revamped**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Stellar-Network-Revamped/README.md) – [Deutsch v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3)
@@ -70,7 +76,7 @@ Install the original [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/rel
 
 ### 🧩 German Language Packs for Mods
 
-I also create German language packs for Starsector mods. You can try the first two as public betas.
+Other mods can add English text or replace German names, descriptions and dialogue from the base game with English versions. My German language packs for mods can translate some of this text. You can try the first two as public betas.
 
 - [**AdvancedGunneryControl – Clanker Fork**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/AdvancedGunneryControl-Clanker-Fork/README.md) – [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2)
 - [**Stellar Network Revamped**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Stellar-Network-Revamped/README.md) – [German v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3)
