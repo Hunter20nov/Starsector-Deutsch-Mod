@@ -12,7 +12,7 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Beta 2 b
 
 Wenn du die Weihnachtsbeta 1 spielst, [installiere Beta 2 einmalig manuell](docs/Installation.md#aktualisierung). Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
-[Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
+[Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md) · [Projektbeitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36949.0)
 
 ### In Arbeit · Beta 3 und Nexerelin
 
