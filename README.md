@@ -14,6 +14,14 @@ Wenn du die Weihnachtsbeta 1 spielst, [installiere Beta 2 einmalig manuell](docs
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
 
+### In Arbeit · Beta 3 und Nexerelin
+
+Für Beta 3 baue ich die deutsche Übersetzung weiter aus. Derzeit liegt der Schwerpunkt auf Kampagnendialogen, Missionen und seltenen Ereignissen.
+
+Mit Histidines Zustimmung arbeite ich außerdem an einer inoffiziellen deutschen Fassung von Nexerelin. Geplant ist ein vollständiges Modpaket, das ihr direkt auf Deutsch installieren könnt.
+
+Beide Fassungen befinden sich noch in Entwicklung. Beta 2 bleibt die aktuelle öffentliche Version der Grundspielübersetzung.
+
 ## 🧩 Deutsche Sprachpakete für Mods
 
 ### Kompatibilität mit anderen Mods
