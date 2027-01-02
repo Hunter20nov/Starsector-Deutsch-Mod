@@ -29,27 +29,38 @@ Mit **Starsector Deutsch** kannst du bereits große Teile des Grundspiels auf De
 
 Die Übersetzung wird kontinuierlich erweitert und verbessert. Vereinzelt können noch englische Texte, sprachliche Unstimmigkeiten oder Darstellungsprobleme auftreten.
 
-### In Arbeit · Nexerelin
+<a name="-deutsche-sprachpakete-für-mods"></a>
 
-Mit Histidines Zustimmung arbeite ich an einer inoffiziellen deutschen Fassung von Nexerelin. Geplant ist ein vollständiges Modpaket, das du direkt auf Deutsch installieren kannst.
+## 🧩 Deutsche Modübersetzungen
 
-## 🧩 Deutsche Sprachpakete für Mods
+### Bereits verfügbar
 
-### Kompatibilität mit anderen Mods
-
-Starsector Deutsch übersetzt das Grundspiel. Andere Mods können eigene englische Texte hinzufügen oder bereits übersetzte Inhalte des Grundspiels ersetzen. Dadurch können einzelne Bezeichnungen, Beschreibungen oder Dialoge wieder auf Englisch erscheinen.
-
-Für ausgewählte Mods biete ich zusätzliche [deutsche Sprachpakete](https://github.com/Hunter20nov/Starsector-Deutsch-Addons) an, um auch diese Inhalte auf Deutsch verfügbar zu machen.
-
-Die ersten beiden Sprachpakete kannst du als öffentliche Beta ausprobieren.
+Für die folgenden Mods kannst du meine deutschen Sprachpakete bereits als öffentliche Beta herunterladen.
 
 - [**AdvancedGunneryControl – Clanker Fork**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/AdvancedGunneryControl-Clanker-Fork/README.md) – [Deutsch v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2)
 - [**Stellar Network Revamped**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Stellar-Network-Revamped/README.md) – [Deutsch v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3)
-- **Nexerelin** – In Vorbereitung
 
-Die jeweilige Originalmod und ihre Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist für die beiden verfügbaren Sprachpakete optional.
+Die jeweilige Originalmod und ihre Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist für beide Sprachpakete optional.
 
-[**📥 Zu den deutschen Sprachpaketen und Downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
+### In Entwicklung
+
+<a name="in-arbeit--nexerelin"></a>
+
+[**Nexerelin**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Nexerelin/README.md)
+
+Mit Histidines Zustimmung arbeite ich an einer inoffiziellen deutschen Fassung von Nexerelin. Geplant ist ein vollständiges Modpaket, das du direkt auf Deutsch installieren kannst. Die benötigten Bibliotheken bleiben separat.
+
+**LTV-Economy**
+
+Eine deutsche Übersetzung von LTV-Economy befindet sich derzeit auf Grundlage der Originalversion 0.5.3 in der Erprobung.
+
+### Kompatibilität mit anderen Mods
+
+Wenn du Starsector mit weiteren Mods spielst, ist es ganz normal, dass dir vereinzelt englische Texte begegnen können. Viele Mods bringen eigene Inhalte mit oder verändern bereits vorhandene Beschreibungen, Dialoge und Anzeigen des Grundspiels. Dadurch können auch bereits übersetzte Texte wieder auf Englisch erscheinen. Das hängt von der jeweiligen Modkombination ab.
+
+Für ausgewählte Mods biete ich zusätzliche [deutsche Übersetzungen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons) an.
+
+[**📥 Zu den deutschen Modübersetzungen und Downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
 
 ## Freiwillige Unterstützung
 
@@ -97,14 +108,22 @@ Install the original [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/rel
 
 [**📥 Download Beta 3 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.183.0-beta.3/Starsector-Deutsch-v0.183.0.zip)
 
-### 🧩 German Language Packs for Mods
+<a name="-german-language-packs-for-mods"></a>
 
-Other mods can add English text or replace German names, descriptions and dialogue from the base game with English versions. My German language packs for mods can translate some of this text. You can try the first two as public betas.
+### 🧩 German Translations for Mods
+
+**Available as public betas**
 
 - [**AdvancedGunneryControl – Clanker Fork**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/AdvancedGunneryControl-Clanker-Fork/README.md) – [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2)
 - [**Stellar Network Revamped**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Stellar-Network-Revamped/README.md) – [German v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3)
-- **Nexerelin** – In preparation
 
-Each language pack requires the original mod and its libraries. The German base game translation is optional for both available language packs.
+Each language pack requires the original mod and its libraries. My German translation of the base game is optional for both.
 
-[**📥 German language packs and downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
+**In development**
+
+- [**Nexerelin**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/blob/main/Mods/Nexerelin/README.md) – With Histidine’s permission, I’m working on an unofficial German edition of the entire mod. You’ll be able to install it directly, with the required libraries installed separately.
+- **LTV-Economy** – I’m testing a German translation based on version 0.5.3.
+
+Depending on your mod combination, you may still see English text. Other mods can add their own content or replace translated text from the base game.
+
+[**📥 German mod translations and downloads**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons)
