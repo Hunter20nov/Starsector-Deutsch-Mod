@@ -1,26 +1,22 @@
 # Starsector Deutsch
 
-Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. Beta 2 bringt überarbeitete Dialoge und Missionstexte, präzisere Angaben zu Fähigkeiten und übersichtlichere Anzeigen in Menüs und auf der Karte.
+Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. In Beta 3 habe ich vor allem Gespräche, Missionen und Meldungen auf der Kampagnenkarte überarbeitet. Auch beim Handel, im Dienst einer Fraktion und beim Ausrüsten deiner Schiffe findest du genauere Hinweise.
 
 ## 📥 Starsector Deutsch – Grundspiel
 
 | Spielversion | Installation | DE-Version | Status | Download |
 | --- | --- | --- | --- | --- |
-| 0.98.5a-RC10 | [Anleitung](docs/Installation.md#installation) | [0.182.0](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/tag/v0.182.0-beta.2) | Öffentliche Beta 2 | [**📥 Starsector Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip) |
+| 0.98.5a-RC10 | [Anleitung](docs/Installation.md#installation) | [0.183.0](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/tag/v0.183.0-beta.3) | Öffentliche Beta 3 | [**📥 Starsector Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.183.0-beta.3/Starsector-Deutsch-v0.183.0.zip) |
 
 **Du brauchst zusätzlich [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2).** JavaLoc ist bereits enthalten.
 
-Wenn du die Weihnachtsbeta 1 spielst, [installiere Beta 2 einmalig manuell](docs/Installation.md#aktualisierung). Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
+[So wechselst du von Beta 2 oder der Weihnachtsbeta 1 auf Beta 3](docs/Installation.md#aktualisierung). Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md) · [Projektbeitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36949.0)
 
-### In Arbeit · Beta 3 und Nexerelin
+### In Arbeit · Nexerelin
 
-Für Beta 3 baue ich die deutsche Übersetzung weiter aus. Derzeit liegt der Schwerpunkt auf Kampagnendialogen, Missionen und seltenen Ereignissen.
-
-Mit Histidines Zustimmung arbeite ich außerdem an einer inoffiziellen deutschen Fassung von Nexerelin. Geplant ist ein vollständiges Modpaket, das ihr direkt auf Deutsch installieren könnt.
-
-Beide Fassungen befinden sich noch in Entwicklung. Beta 2 bleibt die aktuelle öffentliche Version der Grundspielübersetzung.
+Mit Histidines Zustimmung arbeite ich an einer inoffiziellen deutschen Fassung von Nexerelin. Geplant ist ein vollständiges Modpaket, das du direkt auf Deutsch installieren kannst.
 
 ## 🧩 Deutsche Sprachpakete für Mods
 
@@ -48,14 +44,14 @@ Die Übersetzung steht allen Spielern kostenlos zur Verfügung. Eine Unterstütz
 
 [**☕ Spendiere mir einen Kaffee**](https://ko-fi.com/starsectordeutschmod)
 
-## Was ist neu in Beta 2?
+## Was ist neu in Beta 3?
 
-- **Dialoge und Missionen** – Ich habe viele Gespräche überarbeitet. Anreden passen besser zur jeweiligen Person, und die Antworten machen deutlicher, was du als Nächstes tun kannst.
-- **Fähigkeiten und Spielmechanik** – Beschreibungen geben genauer an, wie sich Boni auswirken. Bei „Massenguttransport“ ist zum Beispiel von zwei zusätzlichen Schubstufen die Rede. Auch Angaben zu Beiträgen und Zahlungen sind klarer.
-- **Benutzeroberfläche** – Bei der Bergung und im Ressourcenfenster sind Bezeichnungen verständlicher. Zahlen, Einheiten und Hervorhebungen lassen sich leichter zuordnen.
-- **Karte und Begriffe** – Viele Planeten, Stationen und Sprungpunkte tragen jetzt einheitlichere deutsche Bezeichnungen.“.
+- **Gespräche und Missionen** – In Askonia und an der Galatia-Akademie habe ich Dialoge und Antwortmöglichkeiten überarbeitet. Anreden und Pronomen passen besser zu den beteiligten Personen.
+- **Flotten und Erkundung** – Meldungen erklären genauer, wohin Flotten unterwegs sind, was einen Scan verhindert und wo du nach einem Fund suchen kannst.
+- **Handel und Ausrüstung** – Bei Waffen auf dem Militärmarkt erkennst du leichter, welchen Ruf du brauchst und ob du im Dienst der Fraktion stehen musst. Auch den Waffenvergleich und die Hinweise zu Schiffen und Fähigkeiten habe ich überarbeitet.
+- **Kolonien und Wirtschaft** – Hinweise auf Wachstum, Krisen und Versorgungsengpässe sind verständlicher.
 
-Das Paket enthält ein eigenes Mod-Icon und die Dateien für die Versionsprüfung mit TriOS. Einzelne Kartennamen und andere Texte können noch englische Wörter enthalten. Weitere Hinweise findest du in der [Hilfe](docs/Hilfe.md).
+Das Paket enthält ein eigenes Mod-Icon und die Dateien für die Versionsprüfung mit TriOS. Einige Texte können weiterhin auf Englisch erscheinen. Mehr dazu findest du in der [Hilfe](docs/Hilfe.md).
 
 ## Danksagung
 
@@ -76,11 +72,11 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Beta 2 (v0.182.0) is for Starsector 0.98.5a-RC10. It improves dialogue, mission text, ability descriptions, interface labels and map names. Some English text may still appear.
+I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Beta 3 (v0.183.0) is for Starsector 0.98.5a-RC10. I’ve revised campaign dialogue, mission briefings, fleet reports, market requirements and colony messages. Some English text may still appear.
 
-Install the original [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separately. JavaLoc is included. If you’re switching from Christmas Beta 1, install Beta 2 manually. I recommend backing up your saves before installing, updating or removing mods.
+Install the original [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separately. JavaLoc is included. I recommend backing up your saves before installing, updating or removing mods. You can [upgrade from Beta 2 manually](docs/Installation.md#aktualisierung). If you’re switching from Christmas Beta 1, this first manual update is required.
 
-[**📥 Download Beta 2 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip)
+[**📥 Download Beta 3 (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.183.0-beta.3/Starsector-Deutsch-v0.183.0.zip)
 
 ### 🧩 German Language Packs for Mods
 

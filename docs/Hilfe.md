@@ -1,20 +1,24 @@
-# Hilfe zu Starsector Deutsch · Beta 2
+# Hilfe zu Starsector Deutsch · Beta 3
 
 ## Kann ich mit meiner bisherigen Kampagne weiterspielen?
 
 Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
-Im Spieltest mit Beta 2 ließ sich eine Kampagne laden, speichern und erneut laden. Bei längeren Kampagnen oder anderen Mod-Kombinationen kann das Ergebnis abweichen.
+Mit einer Vorabfassung von Beta 3 ließ sich ein Spielstand aus Beta 2 laden, weiterspielen, auf einem neuen Platz speichern und in derselben Sitzung erneut laden. Die letzten Korrekturen an Anzeigen und Schaltflächen kamen danach hinzu. Für andere Spielstände, längere Kampagnen oder den Wechsel zurück zu einer älteren Version kann ich dir keine Zusage geben.
 
 Lass alle Mods aktiv, die deine Kampagne benötigt. Speichere beim ersten Versuch auf einem neuen Speicherplatz. Meldet Starsector eine fehlende Mod, behalte den ursprünglichen Spielstand und prüfe deine bisherige Modauswahl.
 
 ## Welche Versionen brauche ich?
 
-Für Beta 2 (v0.182.0) brauchst du **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). Installiere PatchLib separat. JavaLoc gehört zur Übersetzung.
+Für Beta 3 (v0.183.0) brauchst du **Starsector 0.98.5a-RC10** und [Original-PatchLib 1.1.2 von Lukas04](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2). Installiere PatchLib separat. JavaLoc gehört zur Übersetzung.
+
+## Wie wechsle ich von Beta 2?
+
+Du kannst [Beta 3 direkt installieren](Installation.md#aktualisierung). Beende das Spiel und verschiebe den alten Übersetzungsordner aus `mods`, bevor du die neue ZIP entpackst. Beta 3 enthält ein Mod-Icon und die Versionsdateien für TriOS. Du kannst die Übersetzung auch ohne TriOS verwenden.
 
 ## Wie wechsle ich von der Weihnachtsbeta 1?
 
-Die Weihnachtsbeta 1 enthält noch keine Versionsprüfung. [Installiere Beta 2 einmalig manuell](Installation.md#aktualisierung). Beta 2 enthält ein Mod-Icon und die Versionsdateien für TriOS. Du kannst die Übersetzung auch ohne TriOS installieren.
+Die Weihnachtsbeta 1 enthält noch keine Versionsprüfung. [Installiere Beta 3 einmalig manuell](Installation.md#aktualisierung). Du kannst Beta 2 überspringen.
 
 ## Muss ich etwas an Java ändern?
 
@@ -22,11 +26,13 @@ Bei einer normalen Starsector-Installation musst du nichts ändern. Wenn du das 
 
 ## Warum erscheint die Übersetzung nicht?
 
-Verwende [Starsector-Deutsch-v0.182.0.zip](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.182.0-beta.2/Starsector-Deutsch-v0.182.0.zip). Nach dem Entpacken sollte `Starsector-Deutsch` direkt im Ordner `mods` liegen. Aktiviere im Launcher **PatchLib** und **Starsector Deutsch**. Die automatisch erzeugten Quellarchive auf GitHub enthalten nur Projektdateien.
+Verwende [Starsector-Deutsch-v0.183.0.zip](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/releases/download/v0.183.0-beta.3/Starsector-Deutsch-v0.183.0.zip). Nach dem Entpacken sollte `Starsector-Deutsch` direkt im Ordner `mods` liegen. Aktiviere im Launcher **PatchLib** und **Starsector Deutsch**. Die automatisch erzeugten Quellarchive auf GitHub enthalten nur Projektdateien.
 
 ## Was kann mir beim Spielen auffallen?
 
-Auf der Karte siehst du vereinzelt noch englische Begriffe wie „Fringe Jump-point“ oder gemischte Bezeichnungen wie „Wüstenplanet world“. Auch in Dialogen können englische Wörter stehen. Gelegentlich fehlen Hervorhebungen oder ein Text passt nicht ganz ins Fenster. Hinweise dazu nehme ich gern über das [Formular für Text und Darstellung](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=text.yml) entgegen.
+In einzelnen Meldungen, Dialogen oder Kartennamen können noch englische Wörter stehen. Je nach Auflösung können lange Texte bis an den Fensterrand reichen oder abgeschnitten sein. Hinweise dazu nehme ich gern über das [Formular für Text und Darstellung](https://github.com/Hunter20nov/Starsector-Deutsch-Mod/issues/new?template=text.yml) entgegen.
+
+Beim Einmotten und Ausmotten siehst du jetzt die gemeinsame Überschrift „Ein- und Ausmotten“. Die Erklärung darunter beschreibt die Aktion für den aktuellen Zustand deines Schiffs.
 
 Bei einzelnen Kauf- und Entschlüsselungsoptionen können die Freischaltbedingungen des Grundspiels von der angezeigten Preisstufe abweichen. Die Übersetzung lässt diese Spielregeln unverändert.
 
