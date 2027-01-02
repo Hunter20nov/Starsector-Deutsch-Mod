@@ -1,6 +1,6 @@
 # Starsector Deutsch
 
-Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. In Beta 3 habe ich vor allem Gespräche, Missionen und Meldungen auf der Kampagnenkarte überarbeitet. Auch beim Handel, im Dienst einer Fraktion und beim Ausrüsten deiner Schiffe findest du genauere Hinweise.
+Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels.
 
 ## 📥 Starsector Deutsch – Grundspiel
 
@@ -13,6 +13,21 @@ Starsector Deutsch ist meine inoffizielle Übersetzung des Grundspiels. In Beta 
 [So wechselst du von Beta 2 oder der Weihnachtsbeta 1 auf Beta 3](docs/Installation.md#aktualisierung). Ich empfehle dir, deine Spielstände zu sichern, bevor du Mods installierst, aktualisierst oder entfernst.
 
 [Installation](docs/Installation.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md) · [Projektbeitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36949.0)
+
+## Was ist bisher auf Deutsch spielbar?
+
+Mit **Starsector Deutsch** kannst du bereits große Teile des Grundspiels auf Deutsch erleben – von deinen ersten Schritten im Perseus-Sektor bis zur Verwaltung deiner eigenen Kolonien.
+
+- **Menüs und Benutzeroberfläche** – Schaltflächen, Einstellungen, Hilfetexte, Tooltips und Meldungen.
+- **Kampagne und Geschichte** – Gespräche, Antwortmöglichkeiten, Missionen, Ereignisse und die Folgen deiner Entscheidungen.
+- **Charakter und Fähigkeiten** – Fähigkeiten, Boni und zusätzliche Effekte der Elite-Stufen.
+- **Flotte und Gefechte** – Flottenverwaltung, Gefechtsziele, Schadensarten, Versorgung, Reparaturen und Bergung.
+- **Schiffe, Ausrüstung und Codex** – Beschreibungen von Schiffen, Waffen, Jägern, Schiffssystemen und Modifikationen sowie Hintergrundinformationen zu den Fraktionen.
+- **Erkundung und Navigation** – Planeten, Stationen, Sprungpunkte, Sensorhinweise und Entdeckungen in unbekannten Systemen.
+- **Handel und Fraktionen** – Waren, Märkte, Lagerverwaltung, Beziehungen und Fraktionsdienst.
+- **Kolonien und Wirtschaft** – Planetenbedingungen, Industrien, Produktion, Warenbedarf, Einnahmen, Ausgaben und Koloniekrisen.
+
+Die Übersetzung wird kontinuierlich erweitert und verbessert. Vereinzelt können noch englische Texte, sprachliche Unstimmigkeiten oder Darstellungsprobleme auftreten.
 
 ### In Arbeit · Nexerelin
 
@@ -72,7 +87,11 @@ Eine Antwort im Dialog passt nicht zur Frage? Im Handelsfenster fehlt das Ende e
 
 ## English summary
 
-I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge. Beta 3 (v0.183.0) is for Starsector 0.98.5a-RC10. I’ve revised campaign dialogue, mission briefings, fleet reports, market requirements and colony messages. Some English text may still appear.
+I’m working on an unofficial German translation of the Starsector base game. The translation is available free of charge.
+
+You can already play much of the base game in German. The translation covers menus and tooltips, campaign dialogue and missions, character skills, fleet management and combat, ships and equipment, Codex entries, exploration, trade, faction relations and colony management. You may still come across English text, awkward wording or display issues.
+
+Beta 3 (v0.183.0) is for Starsector 0.98.5a-RC10. I’ve revised campaign dialogue, mission briefings, fleet reports, market requirements and colony messages.
 
 Install the original [PatchLib 1.1.2](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2) separately. JavaLoc is included. I recommend backing up your saves before installing, updating or removing mods. You can [upgrade from Beta 2 manually](docs/Installation.md#aktualisierung). If you’re switching from Christmas Beta 1, this first manual update is required.
 
